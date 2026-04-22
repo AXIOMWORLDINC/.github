@@ -2,13 +2,13 @@
 
 ### Sovereign by Design.
 
-**The sovereign infrastructure platform African defense is built on.**
+**The sovereign infrastructure platform Global South defense is built on.**
 
 ---
 
-Africa spends **$50 billion** on defense every year. Every dollar runs on foreign infrastructure. That is not security. That is dependency.
+The Global South spends over $50 billion on defense every year. Every dollar runs on foreign infrastructure. That is not security. That is dependency.
 
-Axiomworld builds the foundation — sovereign cloud, verified identity, cross-border interoperability, programmable compliance, and a developer platform — so every African defense company, government security agency, and institutional partner can operate on infrastructure that is physically located on African soil, governed by African law, and under African institutional control.
+Axiomworld builds the foundation — sovereign cloud, verified identity, cross-border interoperability, programmable compliance, and a developer platform — so every Global South defense company, government security agency, and institutional partner can operate on infrastructure that is physically located on sovereign soil, governed by sovereign law, and under sovereign institutional control.
 
 ---
 
@@ -16,11 +16,11 @@ Axiomworld builds the foundation — sovereign cloud, verified identity, cross-b
 
 | Layer | Product | What it does |
 |---|---|---|
-| **01** | `AXIOM CORE` | Sovereign cloud on African bare metal — no foreign kill switch |
+| **01** | `AXIOM CORE` | Sovereign cloud on Global South bare metal — no foreign kill switch |
 | **02** | `AXIOM BRIDGE` | Real-time cross-border intelligence interoperability |
 | **03** | `AXIOM TRUST` | Cryptographic identity verification for every operator |
-| **04** | `AXIOM COMPLY` | Live rules engine for AU + ECOWAS + 54 national laws |
-| **05** | `AXIOM LAUNCHPAD` | Developer platform for the African defense ecosystem |
+| **04** | `AXIOM COMPLY` | Live rules engine for AU, ECOWAS, ASEAN, and Global South national laws |
+| **05** | `AXIOM LAUNCHPAD` | Developer platform for the Global South defense ecosystem |
 
 ### Entry Product
 
